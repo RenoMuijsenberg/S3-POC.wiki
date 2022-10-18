@@ -48,4 +48,4 @@
       `console.log(this.user)`
     `});`
   `}`
-And that is it you will now have a fully functioning login with google.
+* And that is it you will now have a fully functioning login with google.
