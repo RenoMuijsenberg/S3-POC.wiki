@@ -49,4 +49,5 @@
     `});`
   `}`
 * And that is it you will now have a fully functioning login with google.
+
 ![image](https://user-images.githubusercontent.com/43666923/196383060-aeb78ab0-d122-4805-8575-c0619593c3d9.png)
