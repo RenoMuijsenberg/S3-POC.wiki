@@ -36,17 +36,17 @@
 
 * And replace `clientId` with the copied client id.
 * After place the following code in the component.
-`  user: any;
-  loggedIn: any;
+` user: any;`
+  `loggedIn: any;`
 
-  constructor(private authService: SocialAuthService) { }
+  `constructor(private authService: SocialAuthService) { }`
 
-  ngOnInit() {
-    this.authService.authState.subscribe((user) => {
-      this.user = user;
-      this.loggedIn = (user != null);
-      console.log(this.user)
-    });
-  }`
+  `ngOnInit() {`
+    `this.authService.authState.subscribe((user) => {`
+      `this.user = user;`
+      `this.loggedIn = (user != null);`
+      `console.log(this.user)`
+    `});`
+  `}`
 
 And that is it you will now have a fully functioning login with google.
