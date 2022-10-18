@@ -36,7 +36,7 @@
 
 * And replace `clientId` with the copied client id.
 * After place the following code in the component.
-` user: any;`
+`  user: any;`
   `loggedIn: any;`
 
   `constructor(private authService: SocialAuthService) { }`
@@ -48,5 +48,4 @@
       `console.log(this.user)`
     `});`
   `}`
-
 And that is it you will now have a fully functioning login with google.
