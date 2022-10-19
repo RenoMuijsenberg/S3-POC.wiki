@@ -71,5 +71,5 @@ addEventToCalendar(): void {
   constructor(private authService: SocialAuthService, private httpClient: HttpClient) { }
 ```
 * That is it you will now have a functioning google calendar API
-## Result:
+## Result
 ![image](https://user-images.githubusercontent.com/43666923/196651528-78576ce2-78d3-4c5b-a01a-d55d7e4eab4e.png)
