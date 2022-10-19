@@ -20,7 +20,7 @@
         autoLogin: false,
         providers: [{
             id: GoogleLoginProvider.PROVIDER_ID, 
-            provider: new GoogleLoginProvider('763111709962-r92u8nhe0inaujle0do74kl5c0hemno0.apps.googleusercontent.com')
+            provider: new GoogleLoginProvider('clientid')
         }],
         onError: (err) => {
             console.error(err);
