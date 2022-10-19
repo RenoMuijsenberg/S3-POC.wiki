@@ -1,6 +1,3 @@
-## What do we need in this project:
-* Login component
-
 ## Google cloud console steps:
 * First go to [google development console](https://console.cloud.google.com/).
 * Create a new project.
